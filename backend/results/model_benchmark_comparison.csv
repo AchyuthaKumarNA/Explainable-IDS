@@ -1,0 +1,13 @@
+Operation,Mean (ms)_Before,Mean (ms)_After,Latency Improvement (%)
+Single Record Prediction,17.7515,11.6421,34.4162
+Batch Prediction - 100,19.215,17.4493,9.1892
+Batch Prediction - 500,23.9502,23.071,3.671
+Batch Prediction - 1000,31.8701,30.5249,4.2209
+Batch Prediction - 5000,96.6266,77.6069,19.6837
+Batch Prediction - 8187,137.1104,118.3351,13.6936
+Local SHAP Explanation,23.4524,19.7961,15.5903
+Global SHAP - 100,134.2887,64.5868,51.9045
+Global SHAP - 250,194.0677,126.479,34.8274
+Global SHAP - 500,256.3172,221.3589,13.6387
+Global SHAP - 1000,467.4611,408.7155,12.5669
+Global SHAP - 500 (Cached),0.0002,0.0002,0.0

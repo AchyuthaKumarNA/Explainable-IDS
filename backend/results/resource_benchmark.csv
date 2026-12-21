@@ -1,0 +1,2 @@
+Operating System,Processor,Logical CPU Cores,Physical CPU Cores,System RAM (GB),Initial Memory (MB),Final Memory (MB),Memory Change (MB),Average Process CPU (%),Benchmark Duration (s)
+Windows-11-10.0.26300-SP0,"Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",16,10,7.68,350.68,358.05,7.37,1364.7,8.89

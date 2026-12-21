@@ -1,0 +1,11 @@
+Operation,Mean (ms)_Before,Mean (ms)_After,Latency Improvement (%)
+Health API,1.6261,1.6112,0.9163
+Single Prediction API,17.2568,19.634,-13.7754
+Local SHAP API,35.8974,32.1601,10.4111
+Analysis API without Gemini,78.9825,30.9484,60.8161
+Batch API - 100,26.3969,33.2274,-25.8761
+Batch API - 1000,50.4435,62.8625,-24.6196
+Batch API - 8187,253.0182,304.2064,-20.231
+Traffic Simulation API,14.6634,15.5297,-5.9079
+Model Metrics API,4.3124,5.4445,-26.2522
+Global SHAP API - Cached,2.0391,2.4462,-19.9647
